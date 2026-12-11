@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
-    <fullName>SSC_Completion_Year</fullName>
-    <active>true</active>
-    <errorConditionFormula>SSC_Completion_Year__c &lt;2000 ||
-SSC_Completion_Year__c &gt;2025</errorConditionFormula>
-    <errorMessage>SSC Completion Year has to be within 2000 to 2025</errorMessage>
-</ValidationRule>

@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
-    <fullName>Positive_percent</fullName>
-    <active>true</active>
-    <errorConditionFormula>( Diploma_Percentage__c &lt; 0) || ( Diploma_Percentage__c &gt; 1) ||
- (HSC_Percentage__c &lt; 0) ||  (HSC_Percentage__c &gt; 1)</errorConditionFormula>
-    <errorMessage>Enter Proper Percentage given a valid range of  0 to 100.
-Please refer to Diploma Percentage Field or 12 grade.</errorMessage>
-</ValidationRule>
