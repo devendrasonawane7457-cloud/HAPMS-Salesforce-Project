@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Batch_Is_Full</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+  ISNEW(),
+  NOT( ISPICKVAL( Status__c, &quot;Dropped&quot; ) ),
+  Batch__r.Students_Enrolled__c &gt;= Batch__r.Max_Capacity__c
+)</errorConditionFormula>
+    <errorMessage>This batch is full. No seats left.</errorMessage>
+</ValidationRule>
